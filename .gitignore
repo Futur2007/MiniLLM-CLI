@@ -1,0 +1,7 @@
+venv/
+.env
+history.json
+__pycache__/
+*.pyc
+.idea/
+.vscode/
